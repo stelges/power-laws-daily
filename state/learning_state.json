@@ -242,10 +242,10 @@
     "law_29": {
       "introduced": true,
       "introduced_on": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "next_due": "2026-11-29",
-      "review_count": 0,
-      "times_seen": 1
+      "last_seen": "2026-11-30",
+      "next_due": "2026-12-03",
+      "review_count": 1,
+      "times_seen": 2
     },
     "law_30": {
       "introduced": false,
@@ -3436,6 +3436,18 @@
       "output_pdf": null,
       "sent_at": "2026-11-29T14:41:14",
       "output_epub": "output/epub/wochenreview-strategie-und-macht.epub"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "review",
+      "title": "Wiederholung: Gesetz 29: Plane bis zum Ende",
+      "items": [
+        "law_29"
+      ],
+      "output_json": "output/lessons/2026-11-30-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-11-30T16:59:55",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-29-plane-bis-zum-ende.epub"
     }
   ]
 }
