@@ -34,10 +34,10 @@
     "law_03": {
       "introduced": true,
       "introduced_on": "2026-05-04",
-      "last_seen": "2026-10-04",
-      "next_due": "2026-12-03",
-      "review_count": 8,
-      "times_seen": 9
+      "last_seen": "2026-12-05",
+      "next_due": "2027-02-03",
+      "review_count": 9,
+      "times_seen": 10
     },
     "law_04": {
       "introduced": true,
@@ -154,10 +154,10 @@
     "law_18": {
       "introduced": true,
       "introduced_on": "2026-08-12",
-      "last_seen": "2026-10-04",
-      "next_due": "2026-12-03",
-      "review_count": 6,
-      "times_seen": 7
+      "last_seen": "2026-12-05",
+      "next_due": "2027-02-03",
+      "review_count": 7,
+      "times_seen": 8
     },
     "law_19": {
       "introduced": true,
@@ -3474,6 +3474,19 @@
       "output_pdf": null,
       "sent_at": "2026-12-04T07:11:03",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-29-plane-bis-zum-ende.epub"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "review",
+      "title": "Wiederholung: Gesetz 18: Baue keine Festungen, um dich zu schützen",
+      "items": [
+        "law_18",
+        "law_03"
+      ],
+      "output_json": "output/lessons/2026-12-05-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-05T14:38:46",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-18-baue-keine-festungen-um-dich-zu-schutzen.epub"
     }
   ]
 }
