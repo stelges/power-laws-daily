@@ -98,10 +98,10 @@
     "law_11": {
       "introduced": true,
       "introduced_on": "2026-06-25",
-      "last_seen": "2026-11-29",
-      "next_due": "2027-01-28",
-      "review_count": 8,
-      "times_seen": 9
+      "last_seen": "2026-12-06",
+      "next_due": "2027-02-04",
+      "review_count": 9,
+      "times_seen": 10
     },
     "law_12": {
       "introduced": true,
@@ -226,10 +226,10 @@
     "law_27": {
       "introduced": true,
       "introduced_on": "2026-10-31",
-      "last_seen": "2026-11-29",
-      "next_due": "2027-01-28",
-      "review_count": 5,
-      "times_seen": 6
+      "last_seen": "2026-12-06",
+      "next_due": "2027-02-04",
+      "review_count": 6,
+      "times_seen": 7
     },
     "law_28": {
       "introduced": true,
@@ -242,10 +242,10 @@
     "law_29": {
       "introduced": true,
       "introduced_on": "2026-11-28",
-      "last_seen": "2026-12-04",
-      "next_due": "2026-12-11",
-      "review_count": 2,
-      "times_seen": 3
+      "last_seen": "2026-12-06",
+      "next_due": "2026-12-20",
+      "review_count": 3,
+      "times_seen": 4
     },
     "law_30": {
       "introduced": false,
@@ -474,10 +474,10 @@
     "strategy_10": {
       "introduced": true,
       "introduced_on": "2026-07-13",
-      "last_seen": "2026-11-29",
-      "next_due": "2027-01-28",
-      "review_count": 8,
-      "times_seen": 9
+      "last_seen": "2026-12-06",
+      "next_due": "2027-02-04",
+      "review_count": 9,
+      "times_seen": 10
     },
     "strategy_11": {
       "introduced": true,
@@ -3487,6 +3487,21 @@
       "output_pdf": null,
       "sent_at": "2026-12-05T14:38:46",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-18-baue-keine-festungen-um-dich-zu-schutzen.epub"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "weekly_review",
+      "title": "Wochenreview: Gesetz 29: Plane bis zum Ende, Gesetz 27: Nutze das Bedürfnis der Menschen zu glauben, Strategie 10: Schaffe eine bedrohliche Präsenz",
+      "items": [
+        "law_29",
+        "law_27",
+        "strategy_10",
+        "law_11"
+      ],
+      "output_json": "output/lessons/2026-12-06-weekly-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-06T14:50:28",
+      "output_epub": "output/epub/wochenreview-strategie-und-macht.epub"
     }
   ]
 }
