@@ -122,10 +122,10 @@
     "law_14": {
       "introduced": true,
       "introduced_on": "2026-07-11",
-      "last_seen": "2026-10-08",
-      "next_due": "2026-12-07",
-      "review_count": 6,
-      "times_seen": 7
+      "last_seen": "2026-12-07",
+      "next_due": "2027-02-05",
+      "review_count": 7,
+      "times_seen": 8
     },
     "law_15": {
       "introduced": true,
@@ -162,10 +162,10 @@
     "law_19": {
       "introduced": true,
       "introduced_on": "2026-08-21",
-      "last_seen": "2026-10-07",
-      "next_due": "2026-12-06",
-      "review_count": 5,
-      "times_seen": 6
+      "last_seen": "2026-12-07",
+      "next_due": "2027-02-05",
+      "review_count": 6,
+      "times_seen": 7
     },
     "law_20": {
       "introduced": true,
@@ -3502,6 +3502,19 @@
       "output_pdf": null,
       "sent_at": "2026-12-06T14:50:28",
       "output_epub": "output/epub/wochenreview-strategie-und-macht.epub"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "review",
+      "title": "Wiederholung: Gesetz 19: Wisse, mit wem du es zu tun hast",
+      "items": [
+        "law_19",
+        "law_14"
+      ],
+      "output_json": "output/lessons/2026-12-07-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-07T17:00:42",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-19-wisse-mit-wem-du-es-zu-tun-hast.epub"
     }
   ]
 }
