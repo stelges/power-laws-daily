@@ -42,10 +42,10 @@
     "law_04": {
       "introduced": true,
       "introduced_on": "2026-05-12",
-      "last_seen": "2026-10-09",
-      "next_due": "2026-12-08",
-      "review_count": 8,
-      "times_seen": 9
+      "last_seen": "2026-12-08",
+      "next_due": "2027-02-06",
+      "review_count": 9,
+      "times_seen": 10
     },
     "law_05": {
       "introduced": true,
@@ -3515,6 +3515,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-07T17:00:42",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-19-wisse-mit-wem-du-es-zu-tun-hast.epub"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "review",
+      "title": "Wiederholung: Gesetz 4: Sage immer weniger als nötig",
+      "items": [
+        "law_04"
+      ],
+      "output_json": "output/lessons/2026-12-08-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-08T16:48:40",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-4-sage-immer-weniger-als-notig.epub"
     }
   ]
 }
