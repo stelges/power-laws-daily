@@ -248,12 +248,12 @@
       "times_seen": 4
     },
     "law_30": {
-      "introduced": false,
-      "introduced_on": null,
-      "last_seen": null,
-      "next_due": null,
+      "introduced": true,
+      "introduced_on": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "next_due": "2026-12-10",
       "review_count": 0,
-      "times_seen": 0
+      "times_seen": 1
     },
     "law_31": {
       "introduced": false,
@@ -3527,6 +3527,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-08T16:48:40",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-4-sage-immer-weniger-als-notig.epub"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "new_law",
+      "title": "Gesetz 30: Lass deine Leistungen mühelos erscheinen",
+      "items": [
+        "law_30"
+      ],
+      "output_json": "output/lessons/2026-12-09-new-law.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-09T19:16:27",
+      "output_epub": "output/epub/gesetz-der-macht-nummer-30-lass-deine-leistungen-muhelos-erscheinen.epub"
     }
   ]
 }
