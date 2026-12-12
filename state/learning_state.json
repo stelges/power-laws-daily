@@ -560,12 +560,12 @@
       "times_seen": 5
     },
     "strategy_21": {
-      "introduced": false,
-      "introduced_on": null,
-      "last_seen": null,
-      "next_due": null,
+      "introduced": true,
+      "introduced_on": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "next_due": "2026-12-13",
       "review_count": 0,
-      "times_seen": 0
+      "times_seen": 1
     },
     "strategy_22": {
       "introduced": false,
@@ -3564,6 +3564,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-11T22:15:55",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-15-kontrolliere-die-dynamik.epub"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "new_strategy",
+      "title": "Strategie 21: Verhandle, während du vorankommst",
+      "items": [
+        "strategy_21"
+      ],
+      "output_json": "output/lessons/2026-12-12-new-strategy.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-12T20:58:05",
+      "output_epub": "output/epub/gesetz-der-strategie-nummer-21-verhandle-wahrend-du-vorankommst.epub"
     }
   ]
 }
