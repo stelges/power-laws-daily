@@ -42,10 +42,10 @@
     "law_04": {
       "introduced": true,
       "introduced_on": "2026-05-12",
-      "last_seen": "2026-12-08",
-      "next_due": "2027-02-06",
-      "review_count": 9,
-      "times_seen": 10
+      "last_seen": "2026-12-13",
+      "next_due": "2027-02-11",
+      "review_count": 10,
+      "times_seen": 11
     },
     "law_05": {
       "introduced": true,
@@ -122,10 +122,10 @@
     "law_14": {
       "introduced": true,
       "introduced_on": "2026-07-11",
-      "last_seen": "2026-12-07",
-      "next_due": "2027-02-05",
-      "review_count": 7,
-      "times_seen": 8
+      "last_seen": "2026-12-13",
+      "next_due": "2027-02-11",
+      "review_count": 8,
+      "times_seen": 9
     },
     "law_15": {
       "introduced": true,
@@ -162,10 +162,10 @@
     "law_19": {
       "introduced": true,
       "introduced_on": "2026-08-21",
-      "last_seen": "2026-12-07",
-      "next_due": "2027-02-05",
-      "review_count": 6,
-      "times_seen": 7
+      "last_seen": "2026-12-13",
+      "next_due": "2027-02-11",
+      "review_count": 7,
+      "times_seen": 8
     },
     "law_20": {
       "introduced": true,
@@ -250,10 +250,10 @@
     "law_30": {
       "introduced": true,
       "introduced_on": "2026-12-09",
-      "last_seen": "2026-12-10",
-      "next_due": "2026-12-13",
-      "review_count": 1,
-      "times_seen": 2
+      "last_seen": "2026-12-13",
+      "next_due": "2026-12-20",
+      "review_count": 2,
+      "times_seen": 3
     },
     "law_31": {
       "introduced": false,
@@ -3576,6 +3576,21 @@
       "output_pdf": null,
       "sent_at": "2026-12-12T20:58:05",
       "output_epub": "output/epub/gesetz-der-strategie-nummer-21-verhandle-wahrend-du-vorankommst.epub"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "weekly_review",
+      "title": "Wochenreview: Gesetz 19: Wisse, mit wem du es zu tun hast, Gesetz 14: Gib dich als Freund aus, arbeite aber wie ein Spion, Gesetz 4: Sage immer weniger als nötig",
+      "items": [
+        "law_19",
+        "law_14",
+        "law_04",
+        "law_30"
+      ],
+      "output_json": "output/lessons/2026-12-13-weekly-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-13T20:24:34",
+      "output_epub": "output/epub/wochenreview-strategie-und-macht.epub"
     }
   ]
 }
