@@ -562,10 +562,10 @@
     "strategy_21": {
       "introduced": true,
       "introduced_on": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "next_due": "2026-12-13",
-      "review_count": 0,
-      "times_seen": 1
+      "last_seen": "2026-12-14",
+      "next_due": "2026-12-17",
+      "review_count": 1,
+      "times_seen": 2
     },
     "strategy_22": {
       "introduced": false,
@@ -3591,6 +3591,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-13T20:24:34",
       "output_epub": "output/epub/wochenreview-strategie-und-macht.epub"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "review",
+      "title": "Wiederholung: Strategie 21: Verhandle, während du vorankommst",
+      "items": [
+        "strategy_21"
+      ],
+      "output_json": "output/lessons/2026-12-14-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-14T22:25:51",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-21-verhandle-wahrend-du-vorankommst.epub"
     }
   ]
 }
