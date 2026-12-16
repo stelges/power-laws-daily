@@ -530,10 +530,10 @@
     "strategy_17": {
       "introduced": true,
       "introduced_on": "2026-10-03",
-      "last_seen": "2026-10-16",
-      "next_due": "2026-12-15",
-      "review_count": 5,
-      "times_seen": 6
+      "last_seen": "2026-12-16",
+      "next_due": "2027-02-14",
+      "review_count": 6,
+      "times_seen": 7
     },
     "strategy_18": {
       "introduced": true,
@@ -3603,6 +3603,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-14T22:25:51",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-21-verhandle-wahrend-du-vorankommst.epub"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "review",
+      "title": "Wiederholung: Strategie 17: Teile und herrsche",
+      "items": [
+        "strategy_17"
+      ],
+      "output_json": "output/lessons/2026-12-16-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-16T16:33:55",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-17-teile-und-herrsche.epub"
     }
   ]
 }
