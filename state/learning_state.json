@@ -410,10 +410,10 @@
     "strategy_02": {
       "introduced": true,
       "introduced_on": "2026-05-02",
-      "last_seen": "2026-10-18",
-      "next_due": "2026-12-17",
-      "review_count": 10,
-      "times_seen": 11
+      "last_seen": "2026-12-18",
+      "next_due": "2027-02-16",
+      "review_count": 11,
+      "times_seen": 12
     },
     "strategy_03": {
       "introduced": true,
@@ -466,10 +466,10 @@
     "strategy_09": {
       "introduced": true,
       "introduced_on": "2026-07-03",
-      "last_seen": "2026-10-18",
-      "next_due": "2026-12-17",
-      "review_count": 8,
-      "times_seen": 9
+      "last_seen": "2026-12-18",
+      "next_due": "2027-02-16",
+      "review_count": 9,
+      "times_seen": 10
     },
     "strategy_10": {
       "introduced": true,
@@ -3628,6 +3628,19 @@
       "output_pdf": null,
       "sent_at": "2026-12-17T12:11:22",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-21-verhandle-wahrend-du-vorankommst.epub"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "review",
+      "title": "Wiederholung: Strategie 9: Drehe den Spieß um",
+      "items": [
+        "strategy_09",
+        "strategy_02"
+      ],
+      "output_json": "output/lessons/2026-12-18-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-18T11:44:04",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-9-drehe-den-spie-um.epub"
     }
   ]
 }
