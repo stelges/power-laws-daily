@@ -256,12 +256,12 @@
       "times_seen": 3
     },
     "law_31": {
-      "introduced": false,
-      "introduced_on": null,
-      "last_seen": null,
-      "next_due": null,
+      "introduced": true,
+      "introduced_on": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "next_due": "2026-12-20",
       "review_count": 0,
-      "times_seen": 0
+      "times_seen": 1
     },
     "law_32": {
       "introduced": false,
@@ -3641,6 +3641,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-18T11:44:04",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-9-drehe-den-spie-um.epub"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "new_law",
+      "title": "Gesetz 31: Kontrolliere die Optionen anderer",
+      "items": [
+        "law_31"
+      ],
+      "output_json": "output/lessons/2026-12-19-new-law.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-19T11:14:51",
+      "output_epub": "output/epub/gesetz-der-macht-nummer-31-kontrolliere-die-optionen-anderer.epub"
     }
   ]
 }
