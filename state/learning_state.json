@@ -242,10 +242,10 @@
     "law_29": {
       "introduced": true,
       "introduced_on": "2026-11-28",
-      "last_seen": "2026-12-06",
-      "next_due": "2026-12-20",
-      "review_count": 3,
-      "times_seen": 4
+      "last_seen": "2026-12-21",
+      "next_due": "2027-01-20",
+      "review_count": 4,
+      "times_seen": 5
     },
     "law_30": {
       "introduced": true,
@@ -258,10 +258,10 @@
     "law_31": {
       "introduced": true,
       "introduced_on": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "next_due": "2026-12-20",
-      "review_count": 0,
-      "times_seen": 1
+      "last_seen": "2026-12-21",
+      "next_due": "2026-12-24",
+      "review_count": 1,
+      "times_seen": 2
     },
     "law_32": {
       "introduced": false,
@@ -3668,6 +3668,19 @@
       "output_pdf": null,
       "sent_at": "2026-12-20T11:19:52",
       "output_epub": "output/epub/wochenreview-strategie-und-macht.epub"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "review",
+      "title": "Wiederholung: Gesetz 31: Kontrolliere die Optionen anderer",
+      "items": [
+        "law_31",
+        "law_29"
+      ],
+      "output_json": "output/lessons/2026-12-21-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-21T13:12:22",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-31-kontrolliere-die-optionen-anderer.epub"
     }
   ]
 }
