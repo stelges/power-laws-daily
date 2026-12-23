@@ -568,12 +568,12 @@
       "times_seen": 3
     },
     "strategy_22": {
-      "introduced": false,
-      "introduced_on": null,
-      "last_seen": null,
-      "next_due": null,
+      "introduced": true,
+      "introduced_on": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "next_due": "2026-12-24",
       "review_count": 0,
-      "times_seen": 0
+      "times_seen": 1
     },
     "strategy_23": {
       "introduced": false,
@@ -3694,6 +3694,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-22T12:58:25",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-6-ziehe-um-jeden-preis-aufmerksamkeit-auf-dich.epub"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "new_strategy",
+      "title": "Strategie 22: Wisse, wie du Dinge beendest",
+      "items": [
+        "strategy_22"
+      ],
+      "output_json": "output/lessons/2026-12-23-new-strategy.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-23T12:44:53",
+      "output_epub": "output/epub/gesetz-der-strategie-nummer-22-wisse-wie-du-dinge-beendest.epub"
     }
   ]
 }
