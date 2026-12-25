@@ -194,10 +194,10 @@
     "law_23": {
       "introduced": true,
       "introduced_on": "2026-09-26",
-      "last_seen": "2026-10-25",
-      "next_due": "2026-12-24",
-      "review_count": 5,
-      "times_seen": 6
+      "last_seen": "2026-12-25",
+      "next_due": "2027-02-23",
+      "review_count": 6,
+      "times_seen": 7
     },
     "law_24": {
       "introduced": true,
@@ -562,10 +562,10 @@
     "strategy_21": {
       "introduced": true,
       "introduced_on": "2026-12-12",
-      "last_seen": "2026-12-17",
-      "next_due": "2026-12-24",
-      "review_count": 2,
-      "times_seen": 3
+      "last_seen": "2026-12-25",
+      "next_due": "2027-01-08",
+      "review_count": 3,
+      "times_seen": 4
     },
     "strategy_22": {
       "introduced": true,
@@ -3719,6 +3719,19 @@
       "output_pdf": null,
       "sent_at": "2026-12-24T12:50:58",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-22-wisse-wie-du-dinge-beendest.epub"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "review",
+      "title": "Wiederholung: Strategie 21: Verhandle, während du vorankommst",
+      "items": [
+        "strategy_21",
+        "law_23"
+      ],
+      "output_json": "output/lessons/2026-12-25-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-25T12:43:41",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-21-verhandle-wahrend-du-vorankommst.epub"
     }
   ]
 }
