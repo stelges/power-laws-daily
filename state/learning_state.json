@@ -482,10 +482,10 @@
     "strategy_11": {
       "introduced": true,
       "introduced_on": "2026-07-25",
-      "last_seen": "2026-10-25",
-      "next_due": "2026-12-24",
-      "review_count": 7,
-      "times_seen": 8
+      "last_seen": "2026-12-26",
+      "next_due": "2027-02-24",
+      "review_count": 8,
+      "times_seen": 9
     },
     "strategy_12": {
       "introduced": true,
@@ -3732,6 +3732,18 @@
       "output_pdf": null,
       "sent_at": "2026-12-25T12:43:41",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-21-verhandle-wahrend-du-vorankommst.epub"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "review",
+      "title": "Wiederholung: Strategie 11: Tausche Raum gegen Zeit",
+      "items": [
+        "strategy_11"
+      ],
+      "output_json": "output/lessons/2026-12-26-review.json",
+      "output_pdf": null,
+      "sent_at": "2026-12-26T12:13:28",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-strategie-11-tausche-raum-gegen-zeit.epub"
     }
   ]
 }
