@@ -66,10 +66,10 @@
     "law_07": {
       "introduced": true,
       "introduced_on": "2026-05-30",
-      "last_seen": "2026-11-01",
-      "next_due": "2026-12-31",
-      "review_count": 8,
-      "times_seen": 9
+      "last_seen": "2027-01-01",
+      "next_due": "2027-03-02",
+      "review_count": 9,
+      "times_seen": 10
     },
     "law_08": {
       "introduced": true,
@@ -434,10 +434,10 @@
     "strategy_05": {
       "introduced": true,
       "introduced_on": "2026-05-28",
-      "last_seen": "2026-11-01",
-      "next_due": "2026-12-31",
-      "review_count": 8,
-      "times_seen": 9
+      "last_seen": "2027-01-01",
+      "next_due": "2027-03-02",
+      "review_count": 9,
+      "times_seen": 10
     },
     "strategy_06": {
       "introduced": true,
@@ -3811,6 +3811,19 @@
       "output_pdf": null,
       "sent_at": "2026-12-31T13:38:04",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-21-stelle-dich-dummer-als-du-bist.epub"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "review",
+      "title": "Wiederholung: Gesetz 7: Lass andere für dich arbeiten, aber nimm selbst den Ruhm",
+      "items": [
+        "law_07",
+        "strategy_05"
+      ],
+      "output_json": "output/lessons/2027-01-01-review.json",
+      "output_pdf": null,
+      "sent_at": "2027-01-01T14:05:05",
+      "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-7-lass-andere-fur-dich-arbeiten-aber-nimm-selbst-den-ruhm.epub"
     }
   ]
 }
