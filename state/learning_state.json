@@ -264,12 +264,12 @@
       "times_seen": 4
     },
     "law_32": {
-      "introduced": false,
-      "introduced_on": null,
-      "last_seen": null,
-      "next_due": null,
+      "introduced": true,
+      "introduced_on": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "next_due": "2027-01-03",
       "review_count": 0,
-      "times_seen": 0
+      "times_seen": 1
     },
     "law_33": {
       "introduced": false,
@@ -3824,6 +3824,18 @@
       "output_pdf": null,
       "sent_at": "2027-01-01T14:05:05",
       "output_epub": "output/epub/wiederholung-strategie-und-macht-gesetz-7-lass-andere-fur-dich-arbeiten-aber-nimm-selbst-den-ruhm.epub"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "new_law",
+      "title": "Gesetz 32: Spiele mit den Fantasien der Menschen",
+      "items": [
+        "law_32"
+      ],
+      "output_json": "output/lessons/2027-01-02-new-law.json",
+      "output_pdf": null,
+      "sent_at": "2027-01-02T12:41:41",
+      "output_epub": "output/epub/gesetz-der-macht-nummer-32-spiele-mit-den-fantasien-der-menschen.epub"
     }
   ]
 }
